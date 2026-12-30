@@ -1,5 +1,5 @@
 // Keeps a copy of the app so it opens without internet. Newest version is used whenever online.
-const CACHE = 'pile-sketch-v2';
+const CACHE = 'pile-sketch-v4';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'favicon.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => e.waitUntil(

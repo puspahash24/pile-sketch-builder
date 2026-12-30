@@ -4,13 +4,15 @@ A browser app that draws stockyard pile sketches (piles A, B, C and D) to scale 
 
 ## What it does
 
-- Draws each yard on a 300 m by 20 m scale, with 3D piles
+- Draws each yard on a 300 m by 12 m scale, in 3D
 - Reads pile reports (one sheet per pile) for prepared quantity, grades, shifting fines, piles behind and barrel reclaiming
 - Shows shift-wise layers inside a pile, coloured by grade, with **Pile details**
 - Can also roll balances forward from the daily report
 - Offers conical, rhombus, trapezoidal, rectangular and free pile shapes
 - Lets you raise part of a pile for point stacking on top, or drag control points along the whole outline
 - Shows a barrel reclaimer on piles under consumption and a twin boom stacker on piles under preparation
+- Shows tonnes and grades of shifting fines, both under a pile and as separate heaps
+- Keeps new piles on the right of the barrel reclaimer, which moves left to right
 - Works out a pile's grade from its sources
 - Adds a dated sheet to an existing Pile Sketch workbook, or makes a new one, with editable shapes
 - Saves or copies the sketch as a picture
@@ -19,17 +21,18 @@ A browser app that draws stockyard pile sketches (piles A, B, C and D) to scale 
 
 1. **Load reports**: choose one or more pile reports (.xlsx), or drop them on the page.
 2. Check the list of changes, then **Apply to sketch**. If you use the daily report instead, check the tonnes under **Update balances**.
-3. **Export**: add the sheet to your workbook, or save a picture.
+3. **Save**. The sketch stays after a refresh, and earlier copies are under **More > Saved copies**.
+4. **Export**: add the sheet to your workbook, or save a picture.
 
 ## Data and privacy
 
-Files are read in the browser and are not uploaded anywhere. Sketches are saved only in the browser you use. Use **More > Backup to file** to keep a copy or move to another computer.
+Files are read in the browser and are not uploaded anywhere. Sketches are saved only in the browser you use. Use **Share** to send a sketch to another device as a file, link or text code. These contain the real figures of the sketch, so send them only to people who should see them.
 
-The app opens with made-up sample piles. **Do not commit reports, workbooks or backup files to this repository.**
+The app opens with made-up sample piles. **Do not commit reports, workbooks, sketch files or shared links to this repository.**
 
 ## How sizes are worked out
 
-Height comes from prepared tonnes, pile length and bulk density (2.2 t/m3 by default), for a triangular pile with 37 degree slopes, up to 20 m. The drawn length shrinks with the balance. These are calculated sizes, not a survey.
+Height comes from prepared tonnes, pile length and bulk density (2.5 t/m3 by default), for a triangular pile with 34 degree slopes, up to 12 m. The drawn length shrinks with the balance. These are calculated sizes, not a survey.
 
 ## Publish with GitHub Pages
 
