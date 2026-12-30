@@ -13,6 +13,7 @@ A browser app that draws stockyard pile sketches (piles A, B, C and D) to scale 
 - Shows a barrel reclaimer on piles under consumption and a twin boom stacker on piles under preparation
 - Shows tonnes and grades of shifting fines, both under a pile and as separate heaps
 - Keeps new piles on the right of the barrel reclaimer, which moves left to right
+- Shows shift-wise flat layers with a choice of colour scales, minimum and maximum
 - Works out a pile's grade from its sources
 - Adds a dated sheet to an existing Pile Sketch workbook, or makes a new one, with editable shapes
 - Saves or copies the sketch as a picture
@@ -32,7 +33,7 @@ The app opens with made-up sample piles. **Do not commit reports, workbooks, ske
 
 ## How sizes are worked out
 
-Height comes from prepared tonnes, pile length and bulk density (2.5 t/m3 by default), for a triangular pile with 34 degree slopes, up to 12 m. The drawn length shrinks with the balance. These are calculated sizes, not a survey.
+Height comes from prepared tonnes, pile length and bulk density (2.5 t/m3 by default), for a triangular cross-section with 34 degree slopes, up to 12 m. The ends of a pile are drawn at 55 degrees; change this under **More > Pile side angle**. The drawn length shrinks with the balance. These are calculated sizes, not a survey.
 
 ## Publish with GitHub Pages
 
